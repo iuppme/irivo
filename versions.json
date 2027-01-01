@@ -3,7 +3,7 @@
   "archive_date": "2027-01-01",
   "timezone": "UTC+08:00",
   "purpose": "Documentation-only retrospective provenance; historical entries describe archived evidence, not historical Git commits. Public experimental availability is distinguished from formal release acceptance.",
-  "latest_verified_macos_build": 149,
+  "latest_verified_macos_build": 152,
   "latest_verified_ios_prototype_build": 8,
   "windows_source_revision": "W020",
   "records": [
@@ -698,6 +698,16 @@
       "limitations": "未独立正式打包、未覆盖B150；崩溃恢复仍有1次/favicon.ico请求，不可宣称完全零联网；尚需最终合并与正常候选验收。"
     },
     {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 152,
+      "date": "2027-01-01",
+      "status": "Signed public experimental pre-release / maintenance install verified",
+      "changes": "B151工作区保护累计回归、10页单次正常退出及重启、提示取消、主备恢复、显式空防复活；真实跨标签最大化/恢复/系统全屏；深浅网页自动侧栏、透明及无痕回退；声明图标同源限定参数PNG、恶意CRC和重定向拒绝；真实维护升级前8普通标签与升级后三次8/8分组顺序一致，其他根资料不变。",
+      "evidence": "E31",
+      "limitations": "Apple Development非Developer ID、未公证；上游CEF安全修补缺口及H.264/AAC/HEVC能力缺失，实际用户报告官网扩展安装失败或出现独立Chromium窗口，原因继续调查，崩溃重启1 favicon请求；实体滚轮及真实站点完整兼容未验收。公开资产已匿名读取并与本地SHA一致，非正式发行。"
+    },
+    {
       "platform": "iOS",
       "version": "0.1 prototype r1",
       "build": "未单独确认",
@@ -972,16 +982,17 @@
       "version": "W020",
       "build": "1.0.0.20",
       "date": "2027-01-01",
-      "status": "Native private installation candidate / regression ongoing",
-      "changes": "保留schema1主文件并单独校验镜像、pending事务、上一代和墓碑；实际W011旧源码独立fixture可读最新普通页及分组。238文件候选清单已独立校验。",
+      "status": "Native Windows private maintenance install / 20-item isolated workspace pass",
+      "changes": "schema1兼容主文件、代际镜像/墓碑、10页完整升级、旧W011源真实读写再升级、损坏/缺失与镜像故障、空墓碑防复活共20项完成。实际私人维护安装W020；238运行文件校验，原246资料文件字节保持。",
       "evidence": "E30",
-      "limitations": "真实旧版编辑再升级及当前资料保留已验证，剩余故障回归进行中，不是已安装版本；未公开分发。"
+      "limitations": "未正式签名、不公开分发；普通下载、远程API、本地阅读器未达到完整验收。真实用户网站及账号未测试。"
     }
   ],
-  "latest_windows_native_fixture": "W019",
-  "latest_private_macos_candidate": 150,
-  "latest_private_macos_candidate_status": "Installed privately; real workspace regression reported; owner-authorized recovery succeeded; root-cause fix pending; public B149 remains.",
-  "latest_windows_private_install": "W011",
+  "latest_windows_native_fixture": "W020",
+  "latest_private_macos_candidate": 152,
+  "latest_private_macos_candidate_status": "Installed privately; eight tabs preserved. Public experimental pre-release B152 verified. Web Store integration remains inconsistent.",
+  "latest_windows_private_install": "W020",
   "latest_windows_candidate": "W020",
-  "latest_macos_isolated_fixture": 151
+  "latest_macos_isolated_fixture": 152,
+  "latest_public_macos_build": 152
 }
