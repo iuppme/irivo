@@ -3,7 +3,7 @@
   "archive_date": "2027-01-01",
   "timezone": "UTC+08:00",
   "purpose": "Documentation-only retrospective provenance; historical entries describe archived evidence, not historical Git commits or a public release.",
-  "latest_verified_macos_build": 146,
+  "latest_verified_macos_build": 147,
   "latest_verified_ios_prototype_build": 8,
   "windows_source_revision": "W007",
   "records": [
@@ -646,6 +646,16 @@
       "changes": "修复普通工作区在退出/升级时丢失；普通标签及组顺序独立于历史记录设置持久保存，退出前冻结快照，无痕排除，URL去查询/片段并过滤已识别敏感路径。延迟加载，只有选择时访问保存站点。隔离升级、正常重启、历史关闭/清理、移动/删除组保留页面、显式关闭、新标签、合成目标站点请求验证通过。",
       "evidence": "E15",
       "limitations": "继承内核后台联网仍有证据，不等于无外联。旧工作区恢复仅按保留证据，实际站点的会话状态未验收；当前个人预览非公开发行。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 147,
+      "date": "2027-01-01",
+      "status": "Signed private DMG / isolated regression pass",
+      "changes": "统一产品界面、五语设置/侧栏、原生菜单、AI与本地阅读器相关窗口及安装应用名称；地址栏 irivo://settings 真实显示并安全进入受信任内部设置。缩略侧栏扩大可移动窗口的非交互背景，四段高度与实际控件排除、文件夹拖入拖出隔离测试通过。B146→B147 合成普通分组/标签/持久 HttpOnly Cookie 真实迁移，未选页面保持延迟加载。",
+      "evidence": "E18",
+      "limitations": "真人物理拖动与真实第三方账号未验收；个人 Apple Development 严格签名而非 Developer ID/公证，CEF 上游修补缺口仍存在；未宣称全部第三方扩展兼容。"
     },
     {
       "platform": "iOS",
