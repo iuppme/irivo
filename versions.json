@@ -1,6 +1,6 @@
 {
   "product": "irivo",
-  "archive_date": "2027-01-01",
+  "archive_date": "2027-01-02",
   "timezone": "UTC+08:00",
   "purpose": "Documentation-only retrospective provenance; historical entries describe archived evidence, not historical Git commits. Public experimental availability is distinguished from formal release acceptance.",
   "latest_verified_macos_build": 158,
@@ -779,6 +779,16 @@
       "limitations": "应用版本号保持158；无新增内核改动或mpv/B站兼容。仅隔离合成页面测试，真实实体滚轮与网站主题体验待用户验收，实际维护安装后未主动启动浏览器；原公开B158安装包与SHA未覆盖。 公开B158 release内r2独立资产已匿名验证实际大小、SHA与说明；原B158资产保留。"
     },
     {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 159,
+      "date": "2027-01-02",
+      "status": "Signed public experimental pre-release / integrated isolated dual-engine and workspace pass",
+      "changes": "官方 CEF 与系统 WebKit 双引擎自动分流；符合视频站规则的顶层页面直接新建 WK，普通页面保留 CEF。跨引擎正常关闭旧宿主后重建，保留逻辑标签；真实 irivo 隔离地址栏4次双向切换、同一标签ID、4次几何匹配、3轮实际WK变化帧18/19/19，CEF视频请求0，正常退出无新崩溃。购物公开直链视频右键原位播放，37次位置更新、17次剪裁（1次出屏），原CEF页面、表单、交互不变，2次媒体请求仅WK。 高级菜单/默认关闭手动入口6/6独立运行通过；原格式10标签3分组菜单退出和红点退出后重开保留10页，主档/last-good相同，无痕排除、旧档迁移、损坏主档回滚与正常退出通过。正常签包12/12严格签名、DMG CRC、只读挂载275文件及链接一致，未带用户Profile；173678130字节，匿名GitHub资产已核对同一SHA，2027-01-02 07:56已发布为实验预览。",
+      "evidence": "E38",
+      "limitations": "仅合成隔离网页及原创静音媒体；未验收真实网站登录、受保护流、DRM、HDR、真实购物站或实体滚轮；不等于所有网站兼容。手动引擎开关默认关闭。保留首次宿主、购物和清理夹具失败记录；高级清理按站 Chromium 仅准确主机 Cookie（不含域 Cookie），按站缓存/网站资料仅 WebKit，Chromium 内部历史不保证完整清除。数据清理实测是隔离记录/回调、未接触真实用户资料。未实际维护安装个人配置。上游CEF安全补丁缺口、非Developer ID、未公证仍适用；实验版不用于日常或敏感浏览。"
+    },
+    {
       "platform": "iOS",
       "version": "0.1 prototype r1",
       "build": "未单独确认",
@@ -1060,13 +1070,13 @@
     }
   ],
   "latest_windows_native_fixture": "W020",
-  "latest_private_macos_candidate": 158,
-  "latest_private_macos_candidate_status": "B158-r2 signed, local maintenance install verified and public same-version experimental revision",
+  "latest_private_macos_candidate": 159,
+  "latest_private_macos_candidate_status": "B159 signed public experimental preview; isolated runtime fixture passed, personal maintenance install not verified",
   "latest_windows_private_install": "W020",
   "latest_windows_candidate": "W020",
-  "latest_macos_isolated_fixture": 158,
-  "latest_public_macos_build": 158,
+  "latest_macos_isolated_fixture": 159,
+  "latest_public_macos_build": 159,
   "latest_media_research_build": 156,
   "latest_mac_maintenance_revision": "r2",
-  "latest_public_macos_revision": "r2"
+  "latest_public_macos_revision": null
 }

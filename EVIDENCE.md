@@ -158,3 +158,7 @@ B149 曾作为公开实验预览发布，B152 已作为实验预览更新并核�
 - B158-r2 同版本修订，私有维护升级已验证，173603565 B；SHA-256 `3cbf88725288eb50017423bcccb53ee68374a23da184d06443d729f8c529ee2e`。正式候选未携带新增动画夹具；同一原Bundle ID与签装身份，安装主二进制与修订候选一致。实体滚轮和实际站点主题仍待用户验证。原公开 B158 资产与旧SHA均保留。
 
 - B158-r2 已在同一公开实验预览 v1.0-b158 下追加独立资产、更新风险与修订说明；匿名GitHub API回读两个资产均上传完成，原资产和其SHA保留，r2 size173603565/digest与本地一致。https://github.com/iuppme/irivo/releases/download/v1.0-b158/irivo-1.0-Personal-Preview-B158-r2-arm64.dmg 。
+
+- **E38 / B159：** 初始独立 CEF/WK 同宿主回切失败并有两次真实 fixture 崩溃（并非用户安装版）。改用双向正常关闭重建，线程化本地测试服务，实际6次重建及独立左栏技术流程通过。独立验证摘要 SHA-256 `ff867ca66364acc8ce7cb5bf6756cf001f915099aebe9c8b2291f497d3e094c4`。真实产品隔离切换摘要 SHA-256 `de047560afa8fba023871b126a155d7974932557b6e0191f37661e932aca2093`；购物原位摘要 SHA-256 `7499b8560bae68f35bb199dbba30c4c5e9dfd6cdf7773b0d2cc0e22a5d482bb9`。实际用户站点与个人资料未接触。
+
+- B159 正常候选 DMG 173678130 B，SHA-256 `3c0134d97d69767a9523c50305bca5b082d63e041374af2a17cc847c40cbf314`。严格现有Apple Development签名12/12、DMG CRC、独立只读挂载275文件/链接一致且不含用户Profile，五helper fresh、SDK pin一致、无独立fixture标记；非Developer ID、未公证、官方CEF安全补丁未到。隔离旧版工作区菜单/红点退出及重启10/10标签3分组、主备相同、无痕排除与主档损坏恢复通过；高级菜单6/6隔离测试，准确站点历史删除仅合成记录，Cookie/cache/site data仅API回调与支持范围，不等同真实账户删除验证。匿名GitHub release回读 draft=false, prerelease=true, asset uploaded，size/digest一致。https://github.com/iuppme/irivo/releases/tag/v1.0-b159 。
