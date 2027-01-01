@@ -3,9 +3,9 @@
   "archive_date": "2027-01-01",
   "timezone": "UTC+08:00",
   "purpose": "Documentation-only retrospective provenance; historical entries describe archived evidence, not historical Git commits or a public release.",
-  "latest_verified_macos_build": 148,
+  "latest_verified_macos_build": 149,
   "latest_verified_ios_prototype_build": 8,
-  "windows_source_revision": "W007",
+  "windows_source_revision": "W009",
   "records": [
     {
       "platform": "macOS",
@@ -668,6 +668,16 @@
       "limitations": "不新增功能，不等同独立全量运行回归；未经正式公开发行验收，非 Developer ID、未公证，上游 CEF 安全修补缺口未解除。"
     },
     {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 149,
+      "date": "2027-01-01",
+      "status": "Signed private DMG / translation and extension tray regression",
+      "changes": "修复普通网页翻译胶囊在主文档回调顺序、缓存及 App 激活下的显示；真实原生按钮触发合成mock、双语DOM、原文恢复、滚动重载导航均通过；敏感/内部/无痕隐藏，未开启不扫描/请求正文。扩展入口改为自有托盘，实际 Chromium 管理器真实注册扩展元数据；合成MV3真实加载、普通网页 content script 通过、真实详情/设置/标签切换/无痕控制通过且不露整条原生工具栏。",
+      "evidence": "E21",
+      "limitations": "未支持任意扩展原生 action/popup 的独立执行；每项为实际管理详情入口，普通 content-script 有证据但不代表全部插件/订阅AI兼容。翻译使用合成mock，未验证真实第三方账户/模型。Apple Development 非 Developer ID/公证；CEF 上游安全缺口仍存，未作正式公开发行验收。"
+    },
+    {
       "platform": "iOS",
       "version": "0.1 prototype r1",
       "build": "未单独确认",
@@ -816,7 +826,27 @@
       "changes": "x64 实际编译并运行，PE 产品名为 irivo，DLL 1.0.0.7；主窗口、AI窗口、侧栏、设置、地址栏品牌展示，五语渲染5/5；本地模拟 AI 仍可用，正常退出0。官方 bootstrap/native CEF 二进制哈希保持不变。",
       "evidence": "E16",
       "limitations": "未签名公开安装包，未实际安装，未验证真实服务、完整功能或上游内核安全修复。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W008",
+      "build": "未独立确认",
+      "date": "2027-01-01",
+      "status": "Native Windows isolated workspace fixture",
+      "changes": "Windows x64 工作区持久化和惰性恢复独立五阶段（seed、quiet、edit、crash、verify）通过；正常退出与合成强制崩溃后未选择保存页面的本地 marker 请求均0，明确选择仅请求目标A，无痕排除，合成Cookie保留，删除/移组/顺序/活动索引与历史开关分离。",
+      "evidence": "E20",
+      "limitations": "无真实公网或账户、正式签名与完整功能验收；仅独立测试候选。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W009",
+      "build": "1.0.0.9",
+      "date": "2027-01-01",
+      "status": "Native Windows private user-level install",
+      "changes": "正常候选 x64，真实包 PE DLL 1.0.0.9、显示1.0 Preview；CEF 正常 HTTP(S) 安全解析与 pending guard；独立五阶段及13/13解析用例重复通过，正常候选本地起始页实际启动并退出0。用户授权 C 目录个人安装，236个运行文件全部SHA匹配。",
+      "evidence": "E20",
+      "limitations": "未启动真实用户profile、未验证公网/实际登录/API/全部扩展；全部未正式签名，上游CEF安全阻断项不变。"
     }
   ],
-  "latest_windows_native_fixture": "W007 / 1.0.0.7"
+  "latest_windows_native_fixture": "W009 / 1.0.0.9"
 }
