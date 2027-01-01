@@ -114,6 +114,12 @@
 
 | 1.0 Personal Preview / 156 | 2027-01-01 | Independent media research only / CEF integration stopped | 独立原生AV视频渲染测试：原创静音MP4与回环HLS均72帧解码及72种真实视图像素采样，时间轴/resize/滚动/seek及评论位置验证。独立WebKit同窗网页原型13/13：实际48帧变化、5张不同快照、合成网页弹幕/评论交互、持久与无痕隔离、官方清除数据并验证marker消失。〔E35〕 | 均非真实irivo站点验收。实际CEF原位集成首次编译Werror后停止；WebKit双网页引擎方案经产品决定停止，未编译正式候选。保留单一Chromium网页引擎，不维护私有内核源码分支；播放器设计双选AVPlayer/mpv。B站真实视频流、弹幕授权接口及macOS可分发mpv依赖未验证；不安装、不发布、未生成正常DMG。 |
 
+| 1.0 Personal Preview / 157 | 2027-01-01 | Signed private rollback candidate / no independent runtime acceptance | 基于B155 仅撤除实站失败的独立网页兼容入口和WebKit触发路径，保持官方CEF、白壳及原有其它功能，完成干净编译、12/12签名、严格DMG完整性。〔E36〕 | 仅私人回滚候选，独立二进制运行未验收；不安装或公开。 |
+
+| 1.0 Personal Preview / 158 | 2027-01-01 | Signed public experimental pre-release / isolated 8-item runtime pass | 独立原生AVPlayer SDR浮窗：显式本地文件或直接HTTPS MP4/MOV/M4V；真实CEF侧栏入口、原创静音本地视频实际动态像素11/25/38解码帧、暂停、定位1.25秒、关闭回原标签；主CEF白色、真实VP8 WebM 15帧15色；10标签3组单次退出后主备一致并重启完整恢复。8/8实际隔离检查通过，12/12签名、两次DMG验证，官方SDK无修改，未捆绑mpv或测试文件。公开实验预览资产已匿名核验大小及SHA，用户明确批准此状态发布。〔E36〕 | 未维护安装真实用户资料；B站真实视频、弹幕及登录画质未解决，YouTube、远程直链与重定向、HDR/杜比/DRM及真实扩展/翻译未完成验收。mpv官方测试包未通过Gatekeeper，未执行、未安装、未捆绑，UI明确不可用；非双真实播放器。CEF H.264/AAC/HEVC能力缺失，上游安全补丁差距、非Developer ID、非公证仍存在；仅用于隔离尝鲜，不适合敏感或日常浏览。 |
+
+| 1.0 Personal Preview / 158 (r2) | 2027-01-01 | Signed B158 same-version public experimental revision / local maintenance install verified | 修复目标窗口显示前几何准备、同帧交接与旧窗退场，保护最大化前普通恢复尺寸；稳定左栏深浅主题、缩略栏240ms规律缓动。隔离三轮真实原生检查：四种普通/缩略/最大化/恢复页切换frame与page位置一致、每次采样有native ready窗；缩略宽296→96共15个单调级，14次同站干扰151采样保持深色；实际合成页面可信键入、文件夹/工作区及无痕回归、正常退出通过。12/12签名，DMG两次验证；从旧版维护升级前完整校验备份，替换.app后原用户Profile逐文件SHA保持一致。〔E37〕 | 应用版本号保持158；无新增内核改动或mpv/B站兼容。仅隔离合成页面测试，真实实体滚轮与网站主题体验待用户验收，实际维护安装后未主动启动浏览器；原公开B158安装包与SHA未覆盖。公开B158 release内r2独立资产已匿名验大小、SHA和说明。 |
+
 ## iOS：独立原型
 
 | 版本／构建 | 日期 | 状态 | 主要变更与证据 | 未验收／边界 |

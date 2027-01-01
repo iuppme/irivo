@@ -44,6 +44,10 @@
 
 | E35 | AV原生自控渲染独立试验、WebKit同窗独立13项 | 合成MP4/HLS各72帧/72种真实视图变化；WebKit 48帧变化、5张不同快照、合成弹幕/评论及数据安全删除 | CEF集成未通过编译；第二网页引擎停止；B站真实媒体及弹幕未通过，mpv未集成，未打包/安装/发布 |
 
+| E36 | B157/B158 私人签装、B158-VALIDATION.md、实际8项运行隔离证据、release复核与公开资产 | B157撤除失败弹窗，B158实际CEF入口与原生AV动态画面/控制/生命周期；10标签3组恢复；12/12签名、官方SDK不变、DMG两次核验，匿名公开资产摘要一致 | B157未独立实际运行；B158未维护安装。mpv Gatekeeper拒绝，B站/会员画质/弹幕未解；不承诺HDR/杜比或真实站点，非正式安全发行。 |
+
+| E37 | 三轮独立原生动画/主题夹具、正常签装与维护安装校验 | 四类切换几何一致，无native ready空档、栏宽15单调级、同站151采样稳定；合成页真实键入与退出恢复；实际维护升级前原包与资料完整备份，替换.app后Profile字节未改变 | 实体滚轮未验证，真实网站主题体验未验收；版本仍158，原公开资产保留 |
+
 ## 核心回归证据摘要
 
 - **B141**：自制 MV3 的实际 Popup document/context、worker 与 storage 在官方 Chromium 原生入口验证；独立 Sidebar 容器并非伪造第三方账户。Side Panel 没有获得真实宿主验收。
@@ -145,3 +149,12 @@ B149 曾作为公开实验预览发布，B152 已作为实验预览更新并核�
 - B156 原生独立 MP4 渲染日志摘要 SHA-256：`7f9efe919de5ae64c81e9440798a2bfbdec0d36addad88fa759d4bd7756a8cf0`。
 - B156 原生独立 HLS 渲染日志摘要 SHA-256：`d6905e67128fe53289403343ebb20cf7ba85cd07e840d2dfe9335e339275ad20`。
 - B156 独立 WebKit 实际13项回归日志摘要 SHA-256：`6caa965e53cafa80729c7434d358c94cb4017707409defe8dac915dcc657a9d0`。该试验结果不是产品接入；已按产品决定停止双网页内核路线。
+
+- B157 私有回滚包：173559586 B；SHA-256 `eb000b5c166c4abf493101608e28848818c0ba98f6f7cbebc3cb98651146423d`。
+- B158 macOS Apple Silicon 公开实验预览：173577581 B；SHA-256 `fc8c67517a139ba36539c9d79fae57bdd37799f591290815cb359a8c200ba669`，匿名GitHub release资产实际已回读，pre-release=true、draft=false、state=uploaded，大小/摘要与本地相同：https://github.com/iuppme/irivo/releases/tag/v1.0-b158 。B152原下载保留。
+- B158独立验证报告 SHA-256 `7023ab4dd6b678374e2f36445f4fd49dac4b9dd35a25d282080a68b82150b979`；fixture运行日志 SHA-256 `c2d63b3f73c8aea6f702ad0afc67f2281f9fc780413fdbcf74692fb933d255df`；正常包release审计 SHA-256 `53cfb778660b288b1ea885f856cb4d3f61cc5fdc7cb32c983977cda3b0c692bf`。
+- mpv官方macOS ARM64 测试包 SHA-256 `87c7af5d908eb85217899b57d9a24cc9f5316daa93bb6b4a494a34cea25330b7` 与官方公开摘要匹配；Apple系统检查不通过，无可用Developer ID签名，未执行/安装/捆绑。不是B158资产。
+
+- B158-r2 同版本修订，私有维护升级已验证，173603565 B；SHA-256 `3cbf88725288eb50017423bcccb53ee68374a23da184d06443d729f8c529ee2e`。正式候选未携带新增动画夹具；同一原Bundle ID与签装身份，安装主二进制与修订候选一致。实体滚轮和实际站点主题仍待用户验证。原公开 B158 资产与旧SHA均保留。
+
+- B158-r2 已在同一公开实验预览 v1.0-b158 下追加独立资产、更新风险与修订说明；匿名GitHub API回读两个资产均上传完成，原资产和其SHA保留，r2 size173603565/digest与本地一致。https://github.com/iuppme/irivo/releases/download/v1.0-b158/irivo-1.0-Personal-Preview-B158-r2-arm64.dmg 。
