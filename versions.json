@@ -5,7 +5,7 @@
   "purpose": "Documentation-only retrospective provenance; historical entries describe archived evidence, not historical Git commits. Public experimental availability is distinguished from formal release acceptance.",
   "latest_verified_macos_build": 149,
   "latest_verified_ios_prototype_build": 8,
-  "windows_source_revision": "W011",
+  "windows_source_revision": "W017",
   "records": [
     {
       "platform": "macOS",
@@ -678,6 +678,16 @@
       "limitations": "未支持任意扩展原生 action/popup 的独立执行；每项为实际管理详情入口，普通 content-script 有证据但不代表全部插件/订阅AI兼容。翻译使用合成mock，未验证真实第三方账户/模型。Apple Development 非 Developer ID/公证；CEF 上游安全缺口仍存，未作正式公开发行验收。 本次公开仅为实验预览，不等同正式安全发行。"
     },
     {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 150,
+      "date": "2027-01-01",
+      "status": "Signed private DMG / installed; user-reported critical workspace regression",
+      "changes": "原生粘贴并前往地址栏10/10；同源favicon及普通工作区缓存、懒恢复零目标请求；白色承载画布保留网站自身色彩；缩略侧栏24标签布局、自动滚动、拖放；五语移除内核恢复设置；官方商店原生权限确认、真实低权限扩展安装、卸载通过。签名DMG与实际本机升级完成。",
+      "evidence": "E24 E25",
+      "limitations": "实际升级后用户报告全部工作区标签未恢复；已从受授权备份恢复，根因修复进行中。暂不公开B150。实体滚轮未验证，安装扩展偶有内核新标签窗；官方CEF H.264/AAC不支持，上游安全和公证不满足。"
+    },
+    {
       "platform": "iOS",
       "version": "0.1 prototype r1",
       "build": "未单独确认",
@@ -866,7 +876,70 @@
       "changes": "原生图标及左栏三键独立运行验证通过；保持原官方 bootstrap 不变。用户授权私人升级已实际安装，238项运行文件清单验证通过，246个用户资料文件无变化。",
       "evidence": "E23",
       "limitations": "动态暗色图标切换未实测；未正式签名，上游CEF安全风险未解除，不代表真实第三方账户或全部兼容性验收。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W012",
+      "build": "1.0.0.12",
+      "date": "2027-01-01",
+      "status": "Native isolated candidate",
+      "changes": "原生双语胶囊、localhost模拟模型、正文与脚注实际翻译、原文恢复；取消及同URL重载丢弃迟到结果；敏感页阻断，测试请求仅3次，退出0。",
+      "evidence": "E26",
+      "limitations": "未覆盖W011，真实模型质量、远程API未验证。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W013",
+      "build": "1.0.0.13",
+      "date": "2027-01-01",
+      "status": "Native isolated candidate",
+      "changes": "真实Chromium管理WebUI注册信息、侧栏托盘、原生详情、自家设置和无痕拒绝，合成MV3实际测试退出0；未弹整条工具栏。",
+      "evidence": "E26",
+      "limitations": "非官网实际安装；真实Action Popup/Side Panel未实现，未覆盖W011。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W014",
+      "build": "未达到运行验收",
+      "date": "2027-01-01",
+      "status": "Reader isolation experiment blocked",
+      "changes": "临时零能力AppContainer及LPAC前置隔离访问对照通过；子进程（包括最小CRT测试）执行前 DLL_INIT_FAILED；临时profile清理完成。",
+      "evidence": "E27",
+      "limitations": "真实文件与联网隔离未验证；不接入不安全阅读器，不降低沙箱。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W015",
+      "build": "1.0.0.15",
+      "date": "2027-01-01",
+      "status": "Native isolated candidate R2",
+      "changes": "可配置本机AI卡、多轮会话、切换普通标签、模型/端点隔离、清除会话与迟到结果拒绝，隐私入口五语5/5，无痕阻止，独立mock通过并退出0。",
+      "evidence": "E26",
+      "limitations": "未实际接入远程API、真实模型或订阅账号，未覆盖W011。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W016",
+      "build": "1.0.0.16",
+      "date": "2027-01-01",
+      "status": "Native isolated candidate",
+      "changes": "移植官网CRX原生安装委派条件17/17；原创静音H.264 MP4真实不支持，VP8 WebM真实播放；H.264/AAC/HEVC能力检测不支持，VP9/AV1能力检测支持，退出0。",
+      "evidence": "E28",
+      "limitations": "Windows未真实商店安装，普通下载动态回调未通过，未覆盖W011。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W017",
+      "build": "未通过",
+      "date": "2027-01-01",
+      "status": "Native download candidate / failing regression",
+      "changes": "普通下载恢复真实原生Save As入口，独立测试确实进入下载回调；连续未处理原生对话框后测试异常退出。",
+      "evidence": "E28",
+      "limitations": "保存、取消、无痕尚未通过；不得安装或分发此候选，继续修复。"
     }
   ],
-  "latest_windows_native_fixture": "W011"
+  "latest_windows_native_fixture": "W016",
+  "latest_private_macos_candidate": 150,
+  "latest_private_macos_candidate_status": "Installed privately; real workspace regression reported; owner-authorized recovery succeeded; root-cause fix pending; public B149 remains.",
+  "latest_windows_private_install": "W011"
 }
