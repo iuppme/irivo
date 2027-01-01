@@ -98,7 +98,7 @@
 
 | 1.0 Personal Preview / B148 | 2027-01-01 | Signed private DMG / metadata-only increment | 构建号提升为148，实际应用名 irivo、版本1.0；已验证的 B147 应用只调整真实运行包构建元数据，12/12原证书重签，全部 Mach-O 代码／数据段和链接库哈希、非代码资源与软链接、Reader XPC 沙箱权限保持一致。实际只读挂载并核验签名、应用版本和 Applications 链接。〔E19〕 | 不新增功能，不等同独立全量运行回归；未经正式公开发行验收，非 Developer ID、未公证，上游 CEF 安全修补缺口未解除。 |
 
-| 1.0 Personal Preview / B149 | 2027-01-01 | Signed private DMG / translation and extension tray regression | 修复普通网页翻译胶囊在主文档回调顺序、缓存及 App 激活下的显示；真实原生按钮触发合成mock、双语DOM、原文恢复、滚动重载导航均通过；敏感/内部/无痕隐藏，未开启不扫描/请求正文。扩展入口改为自有托盘，实际 Chromium 管理器真实注册扩展元数据；合成MV3真实加载、普通网页 content script 通过、真实详情/设置/标签切换/无痕控制通过且不露整条原生工具栏。〔E21〕 | 未支持任意扩展原生 action/popup 的独立执行；每项为实际管理详情入口，普通 content-script 有证据但不代表全部插件/订阅AI兼容。翻译使用合成mock，未验证真实第三方账户/模型。Apple Development 非 Developer ID/公证；CEF 上游安全缺口仍存，未作正式公开发行验收。 |
+| 1.0 Personal Preview / B149 | 2027-01-01 | Signed public experimental DMG / maintenance install verified | 修复普通网页翻译胶囊在主文档回调顺序、缓存及 App 激活下的显示；真实原生按钮触发合成mock、双语DOM、原文恢复、滚动重载导航均通过；敏感/内部/无痕隐藏，未开启不扫描/请求正文。扩展入口改为自有托盘，实际 Chromium 管理器真实注册扩展元数据；合成MV3真实加载、普通网页 content script 通过、真实详情/设置/标签切换/无痕控制通过且不露整条原生工具栏。 本机构建147已正常退出，备份原应用及完整383个资料文件；149已实际安装并启动，标签、分组、历史、设置、快捷记录五份JSON逐字节一致，383个资料文件数量不变。公开实验预览的GitHub release资产SHA与本地签名包一致，匿名资产列表可见；此前B148安装包已撤下，仅保留沿革。〔E21；E22〕 | 未支持任意扩展原生 action/popup 的独立执行；每项为实际管理详情入口，普通 content-script 有证据但不代表全部插件/订阅AI兼容。翻译使用合成mock，未验证真实第三方账户/模型。Apple Development 非 Developer ID/公证；CEF 上游安全缺口仍存，未作正式公开发行验收。 本次公开仅为实验预览，不等同正式安全发行。 |
 
 ## iOS：独立原型
 
@@ -131,12 +131,15 @@
 | W008 / 未独立确认 | 2027-01-01 | Native Windows isolated workspace fixture | Windows x64 工作区持久化和惰性恢复独立五阶段（seed、quiet、edit、crash、verify）通过；正常退出与合成强制崩溃后未选择保存页面的本地 marker 请求均0，明确选择仅请求目标A，无痕排除，合成Cookie保留，删除/移组/顺序/活动索引与历史开关分离。〔E20〕 | 无真实公网或账户、正式签名与完整功能验收；仅独立测试候选。 |
 | W009 / 1.0.0.9 | 2027-01-01 | Native Windows private user-level install | 正常候选 x64，真实包 PE DLL 1.0.0.9、显示1.0 Preview；CEF 正常 HTTP(S) 安全解析与 pending guard；独立五阶段及13/13解析用例重复通过，正常候选本地起始页实际启动并退出0。用户授权 C 目录个人安装，236个运行文件全部SHA匹配。〔E20〕 | 未启动真实用户profile、未验证公网/实际登录/API/全部扩展；全部未正式签名，上游CEF安全阻断项不变。 |
 
+| W010 / 未独立确认 | 2027-01-01 | Independent icon candidate | Windows 图标独立候选：使用现有日夜品牌原图生成多尺寸原生应用/窗口图标资源，保持官方 CEF bootstrap 原样。〔E23〕 | 独立候选，未单独安装验收；动态暗色切换未实测，未正式签名。 |
+| W011 / 未独立确认 | 2027-01-01 | Native Windows private maintenance install | 原生图标及左栏三键独立运行验证通过；保持原官方 bootstrap 不变。用户授权私人升级已实际安装，238项运行文件清单验证通过，246个用户资料文件无变化。〔E23〕 | 动态暗色图标切换未实测；未正式签名，上游CEF安全风险未解除，不代表真实第三方账户或全部兼容性验收。 |
+
 ## 跨版本安全与发布边界
 
 - 目前固定的桌面 CEF 156.0.35 / Chromium 156.0.8078.149 基线存在后续官方安全修复缺口（官方扩展稳定版 156.0.8078.159 已披露高危修复）。截至此次归档，无相应支持稳定 CEF 版本已完成升级复测的证据，当前任何候选均不应被称为安全验收通过的公开发行版。
 - 本项目不建立强制账号、广告或推荐流，不承诺“绝无联网/绝对无遥测”：继承内核必要通信与隐私边界仍须实际审计。无痕不等于匿名。真实扩展全生态、官方 AI 订阅/AUTH、Apple 系统 Passkey、远程 Web Push、媒体兼容及自动同步均按各自实现与实测边界说明。
 - 所有历史记录使用合成/隔离测试或已有的用户授权个人预览证据。没有凭证、浏览资料、真实账号测试记录、签名私钥、个人路径、源码或安装包被放入本档案。
-- B149 是当前 macOS 桌面个人预览候选，非公开发布；iOS 与 Windows 独立路线尚不能宣称功能齐全。
+- B149 是当前 macOS 桌面公开实验预览，不代表正式安全发行；B148 安装包已撤下，iOS 与 Windows 独立路线尚不能宣称功能齐全。
 
 证据类型与索引见 [EVIDENCE.md](EVIDENCE.md)，结构化记录见 [versions.json](versions.json)。
 

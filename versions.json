@@ -2,10 +2,10 @@
   "product": "irivo",
   "archive_date": "2027-01-01",
   "timezone": "UTC+08:00",
-  "purpose": "Documentation-only retrospective provenance; historical entries describe archived evidence, not historical Git commits or a public release.",
+  "purpose": "Documentation-only retrospective provenance; historical entries describe archived evidence, not historical Git commits. Public experimental availability is distinguished from formal release acceptance.",
   "latest_verified_macos_build": 149,
   "latest_verified_ios_prototype_build": 8,
-  "windows_source_revision": "W009",
+  "windows_source_revision": "W011",
   "records": [
     {
       "platform": "macOS",
@@ -672,10 +672,10 @@
       "version": "1.0 Personal Preview",
       "build": 149,
       "date": "2027-01-01",
-      "status": "Signed private DMG / translation and extension tray regression",
-      "changes": "修复普通网页翻译胶囊在主文档回调顺序、缓存及 App 激活下的显示；真实原生按钮触发合成mock、双语DOM、原文恢复、滚动重载导航均通过；敏感/内部/无痕隐藏，未开启不扫描/请求正文。扩展入口改为自有托盘，实际 Chromium 管理器真实注册扩展元数据；合成MV3真实加载、普通网页 content script 通过、真实详情/设置/标签切换/无痕控制通过且不露整条原生工具栏。",
-      "evidence": "E21",
-      "limitations": "未支持任意扩展原生 action/popup 的独立执行；每项为实际管理详情入口，普通 content-script 有证据但不代表全部插件/订阅AI兼容。翻译使用合成mock，未验证真实第三方账户/模型。Apple Development 非 Developer ID/公证；CEF 上游安全缺口仍存，未作正式公开发行验收。"
+      "status": "Signed public experimental DMG / maintenance install verified",
+      "changes": "修复普通网页翻译胶囊在主文档回调顺序、缓存及 App 激活下的显示；真实原生按钮触发合成mock、双语DOM、原文恢复、滚动重载导航均通过；敏感/内部/无痕隐藏，未开启不扫描/请求正文。扩展入口改为自有托盘，实际 Chromium 管理器真实注册扩展元数据；合成MV3真实加载、普通网页 content script 通过、真实详情/设置/标签切换/无痕控制通过且不露整条原生工具栏。 本机构建147已正常退出，备份原应用及完整383个资料文件；149已实际安装并启动，标签、分组、历史、设置、快捷记录五份JSON逐字节一致，383个资料文件数量不变。公开实验预览的GitHub release资产SHA与本地签名包一致，匿名资产列表可见；此前B148安装包已撤下，仅保留沿革。",
+      "evidence": "E21；E22",
+      "limitations": "未支持任意扩展原生 action/popup 的独立执行；每项为实际管理详情入口，普通 content-script 有证据但不代表全部插件/订阅AI兼容。翻译使用合成mock，未验证真实第三方账户/模型。Apple Development 非 Developer ID/公证；CEF 上游安全缺口仍存，未作正式公开发行验收。 本次公开仅为实验预览，不等同正式安全发行。"
     },
     {
       "platform": "iOS",
@@ -846,7 +846,27 @@
       "changes": "正常候选 x64，真实包 PE DLL 1.0.0.9、显示1.0 Preview；CEF 正常 HTTP(S) 安全解析与 pending guard；独立五阶段及13/13解析用例重复通过，正常候选本地起始页实际启动并退出0。用户授权 C 目录个人安装，236个运行文件全部SHA匹配。",
       "evidence": "E20",
       "limitations": "未启动真实用户profile、未验证公网/实际登录/API/全部扩展；全部未正式签名，上游CEF安全阻断项不变。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W010",
+      "build": "未独立确认",
+      "date": "2027-01-01",
+      "status": "Independent icon candidate",
+      "changes": "Windows 图标独立候选：使用现有日夜品牌原图生成多尺寸原生应用/窗口图标资源，保持官方 CEF bootstrap 原样。",
+      "evidence": "E23",
+      "limitations": "独立候选，未单独安装验收；动态暗色切换未实测，未正式签名。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W011",
+      "build": "未独立确认",
+      "date": "2027-01-01",
+      "status": "Native Windows private maintenance install",
+      "changes": "原生图标及左栏三键独立运行验证通过；保持原官方 bootstrap 不变。用户授权私人升级已实际安装，238项运行文件清单验证通过，246个用户资料文件无变化。",
+      "evidence": "E23",
+      "limitations": "动态暗色图标切换未实测；未正式签名，上游CEF安全风险未解除，不代表真实第三方账户或全部兼容性验收。"
     }
   ],
-  "latest_windows_native_fixture": "W009 / 1.0.0.9"
+  "latest_windows_native_fixture": "W011"
 }
