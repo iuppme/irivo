@@ -110,7 +110,9 @@
 
 | 1.0 Personal Preview / 154 | 2027-01-01 | Signed private media compatibility candidate / integrated fixture pass | 独立系统WebKit兼容播放窗口，仅符合严格规则的普通B站/YouTube公开视频地址显示一次点击入口；25/25原生URL策略、真实CEF侧栏点击和独立WebKit MSE原创静音H.264/AAC分片10/10集成测试通过，可信播放手势、结束无错误、原CEF标签未变、合成Cookie双向隔离、关闭重开临时会话、无痕按钮隐藏。正常私有DMG签名、12/12可执行文件、CRC验核。〔E33〕 | 用户自行安装后报告实际B站入口缺失、原网页不能播放，并反馈黑白闪跳；此次未公开且暂停发布。真实站点/账号/可见流畅度未验证。独立原生WebKit测试12/12帧，隐藏集成测试仅3个呈现回调，不是帧率结论；不改CEF核心、不复制凭证，不代表HDR/DRM或全部网站兼容。上游安全修补缺口、非Developer ID及未公证仍存在。 |
 
-| 1.0 Personal Preview / 155 | 2027-01-01 | Signed private media/theme maintenance candidate / integrated fixture pass | 兼容播放入口改为地址栏下清晰文字按钮；严格公开视频URL规范化，仅由已验证主机和公开视频ID构建干净地址，保留有限合法p/t并剥离追踪及未知参数，41/41原生策略通过。实际合成tracking原页点击均只请求清理后的地址，H.264/AAC双轨可信手势真实播完。侧栏、背板固定白色，主CEF普通和私密网页原生浅色偏好，网站固有深色CSS保持；17/17合并实际fixture通过。正常私有DMG签名及完整性校验。〔E34〕 | 未安装/公开；真实B站及YouTube播放还待用户验收，单独WebKit窗口不继承登录状态、其系统配色不受主CEF改变；不宣称HDR/DRM或可见帧率已验收。网站自身选择深色仍保留；上游CEF安全修补缺口、非Developer ID、未公证仍存在。 |
+| 1.0 Personal Preview / 155 | 2027-01-01 | Signed private B155 / local regression passed / actual website failure | 兼容播放入口改为地址栏下清晰文字按钮；严格公开视频URL规范化，仅由已验证主机和公开视频ID构建干净地址，保留有限合法p/t并剥离追踪及未知参数，41/41原生策略通过。实际合成tracking原页点击均只请求清理后的地址，H.264/AAC双轨可信手势真实播完。侧栏、背板固定白色，主CEF普通和私密网页原生浅色偏好，网站固有深色CSS保持；17/17合并实际fixture通过。正常私有DMG签名及完整性校验。 追加同一实际内核本地身份模式8/8与41种媒体能力探测；默认真实Chrome/Chromium156身份，仅localhost身份配置测试。〔E34〕 | 用户自行安装后，真实B站普通视频兼容入口可见但独立窗口不保留登录、仅有声音且画面不动；直播提示浏览器版本偏低。用户明确拒绝该播放体验，暂停公开发行；YouTube未完成验收。实际检测H.264/H.265/AAC/杜比能力不支持，WebM VP8/VP9/AV1与Opus等仅能力检测通过，不代表实际站点播放。上游CEF安全修补缺口、非Developer ID、未公证仍存在。 |
+
+| 1.0 Personal Preview / 156 | 2027-01-01 | Independent media research only / CEF integration stopped | 独立原生AV视频渲染测试：原创静音MP4与回环HLS均72帧解码及72种真实视图像素采样，时间轴/resize/滚动/seek及评论位置验证。独立WebKit同窗网页原型13/13：实际48帧变化、5张不同快照、合成网页弹幕/评论交互、持久与无痕隔离、官方清除数据并验证marker消失。〔E35〕 | 均非真实irivo站点验收。实际CEF原位集成首次编译Werror后停止；WebKit双网页引擎方案经产品决定停止，未编译正式候选。保留单一Chromium网页引擎，不维护私有内核源码分支；播放器设计双选AVPlayer/mpv。B站真实视频流、弹幕授权接口及macOS可分发mpv依赖未验证；不安装、不发布、未生成正常DMG。 |
 
 ## iOS：独立原型
 
