@@ -1,0 +1,802 @@
+{
+  "product": "irivo",
+  "archive_date": "2027-01-01",
+  "timezone": "UTC+08:00",
+  "purpose": "Documentation-only retrospective provenance; historical entries describe archived evidence, not historical Git commits or a public release.",
+  "latest_verified_macos_build": 146,
+  "latest_verified_ios_prototype_build": 8,
+  "windows_source_revision": "W007",
+  "records": [
+    {
+      "platform": "macOS",
+      "version": "0.0.1",
+      "build": "1",
+      "date": "2026-12-31",
+      "status": "Prototype",
+      "changes": "SwiftUI/AppKit 原生外壳、可移动 AI 卡片原型、毛玻璃、左栏/文件夹与浏览视图插槽；独立面板拖动实验。",
+      "evidence": "E01",
+      "limitations": "仅为原型；浏览内核尚为占位，不代表浏览器产品已可用。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.2",
+      "build": "1",
+      "date": "2026-12-31",
+      "status": "Engine demo",
+      "changes": "CEF ARM64 原生引擎/Views 接入阶段，保留沙箱架构。",
+      "evidence": "E01 E02",
+      "limitations": "0.0.2 的独立功能差分记录不全；该版本归档元数据确证。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.3",
+      "build": "1",
+      "date": "2026-12-31",
+      "status": "Engine demo",
+      "changes": "真实多标签阶段；独立浏览视图、侧栏激活与关闭复验。第一次标签 smoke 失败，后续通过。",
+      "evidence": "E02",
+      "limitations": "版本关联来自归档顺序与阶段日志，而非独立发行说明。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.4",
+      "build": "1",
+      "date": "2026-12-31",
+      "status": "Engine demo",
+      "changes": "网页无外边框、快捷网页添加/保存与网站图标的早期试验。",
+      "evidence": "E02",
+      "limitations": "试验数据；历史快捷页功能之后取消。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.5",
+      "build": "5",
+      "date": "2026-12-31",
+      "status": "Engine demo",
+      "changes": "UI/玻璃视觉打磨；无边框及标签切换隔离回归。",
+      "evidence": "E02",
+      "limitations": "独立设计差分未完整归档。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.6",
+      "build": "6",
+      "date": "2026-12-31",
+      "status": "Engine experiment",
+      "changes": "AppKit 原生毛玻璃侧栏实验；验证原生视图挂接。",
+      "evidence": "E02",
+      "limitations": "实验路径，不表示最终界面采用。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.7",
+      "build": "7",
+      "date": "2026-12-31",
+      "status": "Engine experiment",
+      "changes": "无边框、原生玻璃和独立浮窗继续迭代；后续 popup 专项基线。",
+      "evidence": "E02",
+      "limitations": "精确单项差分未找到，不推定完整能力。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.8",
+      "build": "8",
+      "date": "2026-12-31",
+      "status": "Engine demo",
+      "changes": "保留正常 Chromium 弹窗并将部分用户触发的网页新标签纳入自家侧栏；合成 popup 已实际收纳。",
+      "evidence": "E02",
+      "limitations": ""
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.9",
+      "build": "9 / 10",
+      "date": "2026-12-31",
+      "status": "Signed demo",
+      "changes": "主页快捷入口编辑、重排、历史/恢复等阶段；稳定开发签名复测。归档中同版本含 build 9 和 10。",
+      "evidence": "E02",
+      "limitations": "两个 build 的逐项差分不完整。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.10",
+      "build": "11",
+      "date": "2026-12-31",
+      "status": "Signed demo",
+      "changes": "底部 dock 工具导航调整；独立侧栏/标签布局继续打磨。",
+      "evidence": "E02",
+      "limitations": "归档 dock 专项与版本顺序关联；未找到逐项发行说明。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.11",
+      "build": "12",
+      "date": "2026-12-31",
+      "status": "Signed demo",
+      "changes": "通知及相关玻璃交互阶段：本地合成通知实际显示，Service Worker 与 PushManager 可见；窗体拖动/样式优化。",
+      "evidence": "E02",
+      "limitations": "远程 Web Push 不等于本地通知测试通过。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.12",
+      "build": "13",
+      "date": "2026-12-31",
+      "status": "Signed demo",
+      "changes": "AI 独立卡片专项；实现方向为可脱离主窗并保持自主选择。",
+      "evidence": "E02",
+      "limitations": "阶段目录证据；未声称真实供应商或官方订阅集成。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.13",
+      "build": "14",
+      "date": "2026-12-31",
+      "status": "Signed demo",
+      "changes": "珍珠色磨砂玻璃、视觉层次迭代。",
+      "evidence": "E02",
+      "limitations": "阶段目录证据，精确视觉差分缺失。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.14",
+      "build": "15",
+      "date": "2026-12-31",
+      "status": "Signed demo",
+      "changes": "AI 卡片边缘拖动/定位专项。",
+      "evidence": "E02",
+      "limitations": "阶段目录证据，具体边界尚未完整归档。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.15",
+      "build": "16",
+      "date": "2026-12-31",
+      "status": "Signed demo",
+      "changes": "焦点与原生工具交互专项。",
+      "evidence": "E02",
+      "limitations": "阶段目录证据，独立发行说明缺失。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.16",
+      "build": "17",
+      "date": "2026-12-31",
+      "status": "Signed demo",
+      "changes": "提示气泡与界面细节专项。",
+      "evidence": "E02",
+      "limitations": "阶段目录证据，独立发行说明缺失。"
+    },
+    {
+      "platform": "macOS",
+      "version": "0.0.17",
+      "build": "18",
+      "date": "2026-12-31",
+      "status": "Signed demo baseline",
+      "changes": "统一标签及浏览器壳版本；0.0.17 被保留作为独立 1.0 开发时的历史基线。",
+      "evidence": "E02 E03",
+      "limitations": "归档签名 launcher 元数据确认；不是公证正式发行版。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r1",
+      "build": 100,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "独立 1.0 桌面 Test 启动器/内核的首个留档；保留 0.0.17 基线。累计设计包含 CEF、书签、历史、API 卡片、设置及原生下载。",
+      "evidence": "E03 E04",
+      "limitations": "累计进度文档不能证明每项从 B100 当天首次加入。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r2",
+      "build": 101,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "独立桌面候选第二轮构建保留；继续 1.0 功能集与交互迭代。",
+      "evidence": "E03 E04",
+      "limitations": "未找到逐项独立变更说明。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r3",
+      "build": 102,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "折叠栏、文件夹/标签工作区开始第三至五轮集中验证。",
+      "evidence": "E03 E04",
+      "limitations": "r3–r5 共同记录，不能确认每项精确落在哪一版。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r4",
+      "build": 103,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "延续 r3–r5 工作区、阅读、设置/清理集中迭代。",
+      "evidence": "E03 E04",
+      "limitations": "分阶段归档确认，单轮差分不完整。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r5",
+      "build": 104,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "集中功能基线：紧凑栏、文件夹拖放/排序/折叠、网站图标及本地文件夹标识、网页阅读模式、历史清理/恢复默认设置；合成回归。",
+      "evidence": "E03 E04",
+      "limitations": "跨会话标签恢复当时未验收；完整下载安全验收待做。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r6",
+      "build": 105,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "书脊式紧凑轨、淡线层级、网站自有 favicon；设置按钮单行自适应、关于品牌释义；合成 favicon/布局测试。",
+      "evidence": "E03 E04",
+      "limitations": "当时品牌原画尚未转为系统图标。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r7",
+      "build": 106,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "地址栏书本按钮移到收藏星左侧、底部五枚工具对齐；仍为已验证网页阅读模式。",
+      "evidence": "E03 E04",
+      "limitations": "独立文件阅读器和更复杂文件格式尚待下一阶段。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r8",
+      "build": 107,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "PDF/TXT 独立阅读窗，本地及显式 HTTPS 读文件；双语翻译服务/语言选择和本地模拟 API；字体、组合键、壁纸/快捷入口、工作区视觉合并；多项合成回归。",
+      "evidence": "E03 E04",
+      "limitations": "EPUB 暂缓；真实 Apple 翻译语言包、Finder 手动拖入、真实 API/账号未验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r9",
+      "build": 108,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "品牌原图 ICNS 处理、整条低饱和色带构成文件夹，展开与缩略图形协调；编译/签名验证。",
+      "evidence": "E03 E04",
+      "limitations": "视觉用户验收另计。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r10",
+      "build": 109,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "整条文件夹磨砂玻璃；取消自定义文件夹换图入口但原数据保留；统一透明渐层。",
+      "evidence": "E03 E04",
+      "limitations": "视觉实机验收待定。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r11",
+      "build": 110,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "紧凑态中心轴、层级细线和扁平选中，去厚重背景；隔离对齐/层级/favicon 通过。",
+      "evidence": "E03 E04",
+      "limitations": ""
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r12",
+      "build": 111,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "紧凑文件夹/网站图标放大，统一选中细线；修复 favicon 候选及同源回退/版本参数限制，5项策略测试。",
+      "evidence": "E03 E04",
+      "limitations": "真实站点登录体验未验收；不使用第三方 favicon 查询服务。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r13",
+      "build": 112,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "文件夹统一为中性低饱和烟灰系，展开/缩略同调色板。",
+      "evidence": "E03 E04",
+      "limitations": "仅视觉调整。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r14",
+      "build": 113,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "统一柔光磨砂、图标大小、语言适配；网页阅读与独立阅读器入口分离；持久化翻译默认设置；原生 API 管理器逐条显示与删除确认；合成布局及模拟接口管理通过。",
+      "evidence": "E03 E04",
+      "limitations": "真实 API、真实密钥删除未验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r15",
+      "build": 114,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "阅读器窗口精简/主题同步、favicon 光学校正、约205ms侧栏动画、紧凑栏鼠标拖入拖出文件夹；隔离 CEF 布局与指针事件测试。",
+      "evidence": "E03 E04",
+      "limitations": "物理鼠标拖拽和实站图标实际观感另计。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r16",
+      "build": 115,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "紧凑文件夹成员数字嵌入居中，取消外圈 badge；承继 r15 逻辑。",
+      "evidence": "E03 E04",
+      "limitations": ""
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r17",
+      "build": 116,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "紧凑顶部阅读、翻译、收起键同尺寸统一笔画；折叠键居右。",
+      "evidence": "E03 E04",
+      "limitations": ""
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r18",
+      "build": 117,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "翻译入口改为网页边缘独立原生纵向胶囊；明确触发、页面授权、可取消恢复；合成流程/DOM/无 Cookie 通过。",
+      "evidence": "E03 E04",
+      "limitations": "不表示真实服务或语言包完成。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r19",
+      "build": 118,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "优先高清 favicon、保守浅边背景裁切而保留彩色比例；合成光学测试与拖放复验。",
+      "evidence": "E03 E04",
+      "limitations": ""
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r20",
+      "build": 119,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "纵向翻译胶囊统一珠白柔光、调整宽高与右距，去重阴影与不一致字体；隔离模拟 API/恢复通过。",
+      "evidence": "E03 E04",
+      "limitations": ""
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r21",
+      "build": 120,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "已打开文档的 head 图标元数据有限读取、内存缓存和文档世代防迟到回调；搜索引擎同源 favicon 回退专项。",
+      "evidence": "E03 E04",
+      "limitations": "实际 Google 登录场景未验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r22",
+      "build": 121,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "翻译胶囊横放右下角、小型原/译滑块；取消翻译段数显示；隔离回归发现请求编号冲突。",
+      "evidence": "E03 E04",
+      "limitations": "此轮不是完整修复验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r23",
+      "build": 122,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "CEF 实际分配请求 ID、观察器及时结束及准备超时保护；阅读/选区同机制修正；隔离原文/翻译/恢复通过。",
+      "evidence": "E03 E04",
+      "limitations": ""
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r24",
+      "build": 123,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "公开脚注/页脚说明漏译修复，正文提取预算和分批并发、控件/导航/敏感区域排除；合成公开脚注与原文恢复通过。",
+      "evidence": "E03 E04",
+      "limitations": "真实服务和真实公开网站的完整视觉回归仍待验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r25",
+      "build": 124,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "25种翻译样式与实时预览；地址栏系统分享；独立临时私密浏览上下文，Cookie/Storage/历史/关窗隔离及普通会话重启模拟测试。",
+      "evidence": "E03 E04",
+      "limitations": "私密不等于匿名；无痕下载、密码管理器及系统痕迹未完整验证。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r26",
+      "build": 125,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "批准的日/夜机械虹膜图标，生成透明画布 ICNS；实际隔离运行时深色图标载入。",
+      "evidence": "E03 E04",
+      "limitations": "Finder 刷新及动态切换视觉验收未完成。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r27",
+      "build": 126,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "取消独立三点按键，保留底部扩展入口；五工具及分享/隐私入口隔离测试。",
+      "evidence": "E03 E04",
+      "limitations": "Finder 图标外观待验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r28",
+      "build": 127,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "原生日夜图标采用 Apple Icon Composer 资源，实际编译 Assets.car + fallback ICNS、核对 Aqua/DarkAqua 层；签名候选。",
+      "evidence": "E03 E04",
+      "limitations": "未改系统外观设置，实际 Finder 动态刷新仍待验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r29",
+      "build": 128,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "私密标签烟灰紫视觉区别、普通/隐私眼睛状态及统一品牌；隔离上下文/无历史/普通会话保留回归。",
+      "evidence": "E03 E04",
+      "limitations": ""
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r30",
+      "build": 129,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "WebAuthn/跨设备 passkey 原生扫码探索；本机本地页面测试日志存在。",
+      "evidence": "E03 E04",
+      "limitations": "独立通过结论于 B130 才记录，B129 不宣称真实扫码成功。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Test r31",
+      "build": 130,
+      "date": "2026-12-31",
+      "status": "Signed desktop preview",
+      "changes": "实际 Chromium 原生跨设备 Passkey 二维码、取消流程及能力探针；增加 Bluetooth 权限用途说明；宣传素材内部审阅。",
+      "evidence": "E03 E04 E05",
+      "limitations": "Apple 系统通行密钥授权缺失；真实 iPhone 扫码认证未完成。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 131,
+      "date": "2026-12-31",
+      "status": "Signed private DMG",
+      "changes": "首个独立可安装的自包含 CEF 应用，脱离旧 launcher；独立 profile/Keychain、路径脱敏与便携测试；只读挂载校验及 Applications 快捷入口。",
+      "evidence": "E03 E05",
+      "limitations": "仅私人 Apple Silicon 预览；非 Developer ID、无公证、公开分发与完整许可审查未通过。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 132,
+      "date": "2026-12-31",
+      "status": "Signed private DMG",
+      "changes": "修复安装资料路径含空格导致 URL 编码不一致、设置/首页命令被原守卫拒绝；隔离含空格路径验证中英切换及保留设置。",
+      "evidence": "E03 E05",
+      "limitations": ""
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 133,
+      "date": "2027-01-01",
+      "status": "Signed personal preview + security audit",
+      "changes": "新增非 DRM 流式 EPUB 2/3 原生解析与合成边界测试；PDF/TXT 保留；本机受信测试页才允许 UA 兼容预览，离开则阻止；新版安全隐私审计识别内核 P0、内部页与扩展边界、凭据授权、供应链等问题。",
+      "evidence": "E03 E05 E06",
+      "limitations": "不支持完整指纹伪装、固定布局/DRM EPUB；未通过公开发行验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Security candidate",
+      "build": 134,
+      "date": "2027-01-01",
+      "status": "Isolated security build",
+      "changes": "生产与 fixture 启动路径分离、参数白名单、沙箱强制；自有设置迁入独立信任域、明确真实手势；AI/翻译目的地绑定和用户确认边界；清理行为准确披露；快捷入口/壁纸停用，纯净首页；fresh helper、签名前路径扫描和哈希清单。",
+      "evidence": "E06 E07",
+      "limitations": "B134 与 B134r2 私有隔离构建、ad hoc 签名与静态检查确证；上游内核 P0 未修，全面运行态/公开签名均未通过。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Interaction candidate",
+      "build": 135,
+      "date": "2027-01-01",
+      "status": "Isolated production-policy build",
+      "changes": "扩展入口为原生托盘及扩展管理入口；快捷键改为显式键盘组合捕获、冲突和系统保留键防护，不截取裸键与编辑字段；独立 policy 测试和清洁构建。",
+      "evidence": "E07",
+      "limitations": "没有宣称 Chrome 扩展全生态或外部服务已验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Localization candidate",
+      "build": 136,
+      "date": "2027-01-01",
+      "status": "Isolated fixture",
+      "changes": "加入法语、西语、繁体中文，与英/简中形成同代码五语言；C++/Swift 共享词表、语言门控及界面静态检查；静态配对400项及初始侧栏66项覆盖。",
+      "evidence": "E07",
+      "limitations": "仅隔离 fixture 预览门控，系统菜单、Chromium 原生页及完整 GUI 未通过全量验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Reader candidate",
+      "build": 137,
+      "date": "2027-01-01",
+      "status": "Isolated fixture",
+      "changes": "PDF/EPUB 向独立 Reader XPC 解析服务移出；服务独立沙箱 entitlement、Hardened Runtime、宿主身份校验及源码/签名追溯；保留 TXT，远程读取安全暂缓。",
+      "evidence": "E07",
+      "limitations": "组件静态、签名和集成 fixture 证据；完整恶意文档/运行安全仍需独立审计。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 138,
+      "date": "2027-01-01",
+      "status": "Signed personal preview",
+      "changes": "自有设置单独清理访问、最近关闭、结束下载列表、普通 Cookie、HTTP cache；异步完成才提示，不声称拭除全部原生记录。个人版打开五语言顺序英法西繁简，纯净主页保留，Reader XPC 路径保留；清洁正常+fixture 签名。",
+      "evidence": "E07 E08",
+      "limitations": "普通用户版未完成正式安全审计及公证；五语言原生系统/内核菜单仍待验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 139,
+      "date": "2027-01-01",
+      "status": "Signed personal preview",
+      "changes": "修复 CEF 单实例 relaunch 多建默认 Chromium 窗：基线同 profile 二次启动可见窗1→2，修复1→1且 handled=true；活动标签重开；折叠区空白边/底部 native AppKit 真实鼠标拖动补救及实际坐标边界。",
+      "evidence": "E08",
+      "limitations": "正常认证/支付/独立弹窗不一律关闭；全物理交互与跨场景回归仍有边界。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 140,
+      "date": "2027-01-01",
+      "status": "Signed personal preview",
+      "changes": "新增活动网页真实 CEF 缩放比例、−/+、100%复位，位于新标签/文件夹行右侧；缩略栏隐藏，不缩放侧栏及应用内部设置。",
+      "evidence": "E08",
+      "limitations": "版本源差分及签名清洁构建确证；不在本文声称全量比例 GUI/跨站性能验收。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 141,
+      "date": "2027-01-01",
+      "status": "Signed private DMG",
+      "changes": "CEF 原生扩展工具栏通过同页 overlay 承载：订阅扩展只能原生用户点按、停靠页内；API/本地卡片仍可脱离；自制 MV3 Popup 真正上下文、worker/存储与复开验证。",
+      "evidence": "E09",
+      "limitations": "真实第三方 AI 账户未验收，Side Panel 不通过，任意 Popup 尺寸不保证完全页内。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 142,
+      "date": "2027-01-01",
+      "status": "Signed private DMG",
+      "changes": "关于与设置页直接读取实际运行包中的版本号；DMG 卷名区分 B142，恢复 Applications 拖装快捷入口；12个 Mach-O 严格验签/只读挂载验证。",
+      "evidence": "E09",
+      "limitations": "随后 B142 真实崩溃报告确认，见 B143/B144。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Regression candidate",
+      "build": 143,
+      "date": "2027-01-01",
+      "status": "Isolated fixture only",
+      "changes": "修复原生返回卡片按钮同步销毁所属控件的生命周期问题（延迟到 UI task 并校验对象）；同侧栏文件夹二次确认保留网页；新标签仅显示活动壳窗。隔离 AppKit 鼠标事件/AX 两轮、文件夹/标签回归 exit0。",
+      "evidence": "E10",
+      "limitations": "没有独立 B143 正常发行包；合并至 B144。文件夹测试不是物理鼠标或真实用户文件夹。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 144,
+      "date": "2027-01-01",
+      "status": "Signed private DMG",
+      "changes": "承继 B143；新增仅在本地历史开启时的普通标签崩溃快照，去 URL 查询/片段并排除已识别验证页，无痕/AI/账户凭证不写入。隔离三标签强制结束后恢复两个普通同文件夹标签、可见壳窗1、游离 Chromium 0；正常退出快照消失，历史关闭不生成；所有 B143 回归通过。稳定侧栏菜单避免普通图标/标题更新重建。",
+      "evidence": "E10",
+      "limitations": "B142 既有崩溃会话无壳快照，不保证自动迁移；现有 Chromium Sessions 未读取/删除。独立签名 DMG 核验，未公证公开发行。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 145,
+      "date": "2027-01-01",
+      "status": "Signed private DMG",
+      "changes": "地址栏原生右键“粘贴并前往”仅限活动可信本地地址框、显式选择才读纯文本；五语菜单，隔离剪贴板两轮实际入口通过；合成网址已导航、合成搜索解析通过且未外发。新标签/文件夹回归通过。",
+      "evidence": "E14",
+      "limitations": "普通系统剪贴板内容未参与；非地址区域物理点选未验收。随后发现正常退出或升级时工作区页丢失。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 146,
+      "date": "2027-01-01",
+      "status": "Signed private DMG / workspace recovery",
+      "changes": "修复普通工作区在退出/升级时丢失；普通标签及组顺序独立于历史记录设置持久保存，退出前冻结快照，无痕排除，URL去查询/片段并过滤已识别敏感路径。延迟加载，只有选择时访问保存站点。隔离升级、正常重启、历史关闭/清理、移动/删除组保留页面、显式关闭、新标签、合成目标站点请求验证通过。",
+      "evidence": "E15",
+      "limitations": "继承内核后台联网仍有证据，不等于无外联。旧工作区恢复仅按保留证据，实际站点的会话状态未验收；当前个人预览非公开发行。"
+    },
+    {
+      "platform": "iOS",
+      "version": "0.1 prototype r1",
+      "build": "未单独确认",
+      "date": "2027-01-01",
+      "status": "Simulator experiment",
+      "changes": "WKWebView 原型，抽屉仅通过左滑条拉出、右侧翻译胶囊设计；首次模拟器手势断言失败。",
+      "evidence": "E11",
+      "limitations": "非完整 Mac 等功能移植。"
+    },
+    {
+      "platform": "iOS",
+      "version": "0.1 prototype r2",
+      "build": "未单独确认",
+      "date": "2027-01-01",
+      "status": "Simulator experiment",
+      "changes": "左侧抽屉手势第二轮迭代；模拟器测试仍有失败。",
+      "evidence": "E11",
+      "limitations": "逐项独立差分未完整记录。"
+    },
+    {
+      "platform": "iOS",
+      "version": "0.1 prototype r3",
+      "build": "未单独确认",
+      "date": "2027-01-01",
+      "status": "Simulator pass",
+      "changes": "仅滑条开启侧栏、相对侧翻译胶囊的模拟器 UI 用例首次通过，含展开与收起。",
+      "evidence": "E11",
+      "limitations": "翻译入口为外观原型，不代表真实翻译/AI。"
+    },
+    {
+      "platform": "iOS",
+      "version": "0.1 prototype r4",
+      "build": "未单独确认",
+      "date": "2027-01-01",
+      "status": "Simulator pass",
+      "changes": "文件夹视觉重新设计；滑条/胶囊用例通过。",
+      "evidence": "E11",
+      "limitations": ""
+    },
+    {
+      "platform": "iOS",
+      "version": "0.1 prototype r5",
+      "build": "未单独确认",
+      "date": "2027-01-01",
+      "status": "Simulator experiment",
+      "changes": "原生分享入口专项测试，首次分享 sheet 断言失败。",
+      "evidence": "E11",
+      "limitations": ""
+    },
+    {
+      "platform": "iOS",
+      "version": "0.1 prototype r6",
+      "build": "未单独确认",
+      "date": "2027-01-01",
+      "status": "Simulator pass",
+      "changes": "分享 sheet 调整后模拟器用例通过。",
+      "evidence": "E11",
+      "limitations": "分享外部目的地由用户决定。"
+    },
+    {
+      "platform": "iOS",
+      "version": "0.1 prototype r7",
+      "build": 7,
+      "date": "2027-01-01",
+      "status": "Personal device test build",
+      "changes": "地址栏下置、系统分享及导航；模拟器回归通过，个人开发签名真机安装成功记录存在。",
+      "evidence": "E11",
+      "limitations": "WKWebView 原型；真实翻译、AI、扩展、完整持久化及 macOS 功能对齐未完成，个人签名有时效。"
+    },
+    {
+      "platform": "iOS",
+      "version": "0.1 prototype r8",
+      "build": 8,
+      "date": "2027-01-01",
+      "status": "Signed personal test build / simulator pass",
+      "changes": "0.1 Build8，应用显示名/名称/可执行文件一致，原有 Bundle ID、签名团队与 entitlements 保持一致。专用模拟器原生侧栏交互、设置/AI预览提示、翻译胶囊、系统分享和正常空白页UI 2/2；手势单测7/7。Release ARM64 Personal Team 严格签名通过。",
+      "evidence": "E17",
+      "limitations": "未安装或覆盖真实手机；个人签名有时效，嵌入 provisioning 存在但不读取具体到期时间。仍为 WKWebView 原型，未宣称完整 Mac 功能或正式发行。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W001",
+      "build": "B140 基线",
+      "date": "2027-01-01",
+      "status": "Source-only fixture port",
+      "changes": "迁移 CEF Views 核心界面/标签/缩放，本机开发 profile、受限写入与 Windows x64 官方沙箱 bootstrap 装配；初版私有源码归档。",
+      "evidence": "E12",
+      "limitations": "Windows 原生编译/运行未证实，下载等功能隔离，未打包。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W002",
+      "build": "B142 基线",
+      "date": "2027-01-01",
+      "status": "Source-only fixture port",
+      "changes": "三方合并共享侧栏、版本号及原生订阅托盘停靠逻辑；Windows 窗口控件、显式组合键、受限 C: fixture、模拟 MV3；相同 CEF 头文件的共享 C++ 语法和 portable 策略测试通过。",
+      "evidence": "E12",
+      "limitations": "截至本档案对应证据仅为源码+宿主语法/策略，不是 Windows 原生编译及安装包；AI/翻译/阅读器等未验收。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W003",
+      "build": "1.0.142.3",
+      "date": "2027-01-01",
+      "status": "Native Windows fixture / regression ongoing",
+      "changes": "官方 CEF 156 SDK 哈希校验，Windows x64 沙箱配置启用并原生编译通过；PE/DLL 版本 1.0.142.3；原生 HWND、AX 本地控件、渲染进程实际出现，renderer restricted token integrity RID 0、GPU 低完整性受限。",
+      "evidence": "E13",
+      "limitations": "未签名；首次崩溃后启动仍出现游离 Chromium 窗口，原生运行回归进行中；未使用真实账号，未公开发行，AI/翻译/阅读器等完整能力未验收。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W004",
+      "build": "未独立确认",
+      "date": "2027-01-01",
+      "status": "Native Windows fixture",
+      "changes": "x64 官方沙箱构建，延迟原生 AI 托盘返回代理；实际同一 Browser/toolbar 恢复；两个标签仅一个可见窗口、无游离 Chromium 窗口。",
+      "evidence": "E16",
+      "limitations": "未验证实际鼠标点击及第三方扩展兼容；仅隔离构建，无正式安装和公开签名。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W005",
+      "build": "未独立确认",
+      "date": "2027-01-01",
+      "status": "Isolated Windows component fixture",
+      "changes": "独立 WinHTTP 与 Windows Credential Manager 测试限定 localhost；13项通过，包括拒绝重定向和不安全端点、删除合成凭证。",
+      "evidence": "E16",
+      "limitations": "组件级隔离测试不代表完整浏览器运行、真实API/账户或公开安装。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W006",
+      "build": "未独立确认",
+      "date": "2027-01-01",
+      "status": "Native Windows fixture",
+      "changes": "实际 Windows 原生应用编译，使用本地模拟接口的 AI 卡片获得可见回复，正常退出0。",
+      "evidence": "E16",
+      "limitations": "不代表真实第三方 API 或账户、翻译/阅读器全部功能；无公开安装签名验收。"
+    },
+    {
+      "platform": "Windows",
+      "version": "W007",
+      "build": "1.0.0.7",
+      "date": "2027-01-01",
+      "status": "Native Windows fixture",
+      "changes": "x64 实际编译并运行，PE 产品名为 irivo，DLL 1.0.0.7；主窗口、AI窗口、侧栏、设置、地址栏品牌展示，五语渲染5/5；本地模拟 AI 仍可用，正常退出0。官方 bootstrap/native CEF 二进制哈希保持不变。",
+      "evidence": "E16",
+      "limitations": "未签名公开安装包，未实际安装，未验证真实服务、完整功能或上游内核安全修复。"
+    }
+  ],
+  "latest_windows_native_fixture": "W007 / 1.0.0.7"
+}
