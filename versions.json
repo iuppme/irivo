@@ -708,6 +708,16 @@
       "limitations": "Apple Development非Developer ID、未公证；上游CEF安全修补缺口及H.264/AAC/HEVC能力缺失，实际用户报告官网扩展安装失败或出现独立Chromium窗口，原因继续调查，崩溃重启1 favicon请求；实体滚轮及真实站点完整兼容未验收。公开资产已匿名读取并与本地SHA一致，非正式发行。"
     },
     {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 153,
+      "date": "2027-01-01",
+      "status": "Signed private candidate / registry feedback fixture verified",
+      "changes": "真实Chromium扩展登记反馈：原生下载结束仅为待确认，匹配真实自制MV3登记ID才提示成功；缺失三次后未确认，取消不误报，整条原生工具栏保持隐藏。官网路由17/17，实际128KiB普通下载、明确链接导出、敏感链不持久化通过。正常私有DMG签名及12/12可执行文件校验。",
+      "evidence": "E32",
+      "limitations": "未安装、未公开；真实官方商店未重新安装，原生安装通知仍可能打开独立Chromium窗口，任意扩展popup/side panel不支持。上游安全缺口、非Developer ID、未公证、实际媒体网站兼容仍未解除。"
+    },
+    {
       "platform": "iOS",
       "version": "0.1 prototype r1",
       "build": "未单独确认",
@@ -989,10 +999,10 @@
     }
   ],
   "latest_windows_native_fixture": "W020",
-  "latest_private_macos_candidate": 152,
-  "latest_private_macos_candidate_status": "Installed privately; eight tabs preserved. Public experimental pre-release B152 verified. Web Store integration remains inconsistent.",
+  "latest_private_macos_candidate": 153,
+  "latest_private_macos_candidate_status": "Signed private candidate, isolated registry feedback verified; not installed or published",
   "latest_windows_private_install": "W020",
   "latest_windows_candidate": "W020",
-  "latest_macos_isolated_fixture": 152,
+  "latest_macos_isolated_fixture": 153,
   "latest_public_macos_build": 152
 }
