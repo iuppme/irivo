@@ -722,10 +722,20 @@
       "version": "1.0 Personal Preview",
       "build": 154,
       "date": "2027-01-01",
-      "status": "Signed private media compatibility candidate / integrated fixture pass",
+      "status": "Signed private candidate / owner-installed; real site compatibility entry failed",
       "changes": "独立系统WebKit兼容播放窗口，仅符合严格规则的普通B站/YouTube公开视频地址显示一次点击入口；25/25原生URL策略、真实CEF侧栏点击和独立WebKit MSE原创静音H.264/AAC分片10/10集成测试通过，可信播放手势、结束无错误、原CEF标签未变、合成Cookie双向隔离、关闭重开临时会话、无痕按钮隐藏。正常私有DMG签名、12/12可执行文件、CRC验核。",
       "evidence": "E33",
-      "limitations": "未实际安装或公开、实站账号/播放/可见流畅度未验证。独立原生WebKit测试12/12帧，隐藏集成测试仅3个呈现回调，不是帧率结论；不改CEF核心、不复制凭证，不代表HDR/DRM或全部网站兼容。上游安全修补缺口、非Developer ID及未公证仍存在。"
+      "limitations": "未经独立安装数据核验、未公开、实站账号/播放/可见流畅度未验证。独立原生WebKit测试12/12帧，隐藏集成测试仅3个呈现回调，不是帧率结论；不改CEF核心、不复制凭证，不代表HDR/DRM或全部网站兼容。上游安全修补缺口、非Developer ID及未公证仍存在。 用户自行安装后实际反馈B站兼容按钮缺失、原网页视频不能播放，另反馈加载黑白跳动；暂停B154公开，进入B155整改。"
+    },
+    {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 155,
+      "date": "2027-01-01",
+      "status": "Signed private media/theme maintenance candidate / integrated fixture pass",
+      "changes": "兼容播放入口改为地址栏下清晰文字按钮；严格公开视频URL规范化，仅由已验证主机和公开视频ID构建干净地址，保留有限合法p/t并剥离追踪及未知参数，41/41原生策略通过。实际合成tracking原页点击均只请求清理后的地址，H.264/AAC双轨可信手势真实播完。侧栏、背板固定白色，主CEF普通和私密网页原生浅色偏好，网站固有深色CSS保持；17/17合并实际fixture通过。正常私有DMG签名及完整性校验。",
+      "evidence": "E34",
+      "limitations": "未安装/公开；真实B站及YouTube播放还待用户验收，单独WebKit窗口不继承登录状态、其系统配色不受主CEF改变；不宣称HDR/DRM或可见帧率已验收。网站自身选择深色仍保留；上游CEF安全修补缺口、非Developer ID、未公证仍存在。"
     },
     {
       "platform": "iOS",
@@ -1009,10 +1019,10 @@
     }
   ],
   "latest_windows_native_fixture": "W020",
-  "latest_private_macos_candidate": 154,
-  "latest_private_macos_candidate_status": "Signed private WebKit media compatibility candidate, independent integrated fixture completed; website/user acceptance pending, not installed or public",
+  "latest_private_macos_candidate": 155,
+  "latest_private_macos_candidate_status": "Signed private B155 candidate with real integrated local fixture; website acceptance pending, not installed or published",
   "latest_windows_private_install": "W020",
   "latest_windows_candidate": "W020",
-  "latest_macos_isolated_fixture": 154,
+  "latest_macos_isolated_fixture": 155,
   "latest_public_macos_build": 152
 }

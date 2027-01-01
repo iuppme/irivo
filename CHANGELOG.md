@@ -108,7 +108,9 @@
 
 | 1.0 Personal Preview / 153 | 2027-01-01 | Signed private candidate / registry feedback fixture verified | 真实Chromium扩展登记反馈：原生下载结束仅为待确认，匹配真实自制MV3登记ID才提示成功；缺失三次后未确认，取消不误报，整条原生工具栏保持隐藏。官网路由17/17，实际128KiB普通下载、明确链接导出、敏感链不持久化通过。追加真实DNR合成MV3拦截11/11，扩展自身角标7→2，单插件角标未能接入托盘。正常私有DMG签名及12/12可执行文件校验。〔E32〕 | 未安装、未公开；真实官方商店未重新安装，原生安装通知仍可能打开独立Chromium窗口，任意扩展popup/side panel不支持。上游安全缺口、非Developer ID、未公证、实际媒体网站兼容仍未解除。 |
 
-| 1.0 Personal Preview / 154 | 2027-01-01 | Signed private media compatibility candidate / integrated fixture pass | 独立系统WebKit兼容播放窗口，仅符合严格规则的普通B站/YouTube公开视频地址显示一次点击入口；25/25原生URL策略、真实CEF侧栏点击和独立WebKit MSE原创静音H.264/AAC分片10/10集成测试通过，可信播放手势、结束无错误、原CEF标签未变、合成Cookie双向隔离、关闭重开临时会话、无痕按钮隐藏。正常私有DMG签名、12/12可执行文件、CRC验核。〔E33〕 | 未实际安装或公开、实站账号/播放/可见流畅度未验证。独立原生WebKit测试12/12帧，隐藏集成测试仅3个呈现回调，不是帧率结论；不改CEF核心、不复制凭证，不代表HDR/DRM或全部网站兼容。上游安全修补缺口、非Developer ID及未公证仍存在。 |
+| 1.0 Personal Preview / 154 | 2027-01-01 | Signed private media compatibility candidate / integrated fixture pass | 独立系统WebKit兼容播放窗口，仅符合严格规则的普通B站/YouTube公开视频地址显示一次点击入口；25/25原生URL策略、真实CEF侧栏点击和独立WebKit MSE原创静音H.264/AAC分片10/10集成测试通过，可信播放手势、结束无错误、原CEF标签未变、合成Cookie双向隔离、关闭重开临时会话、无痕按钮隐藏。正常私有DMG签名、12/12可执行文件、CRC验核。〔E33〕 | 用户自行安装后报告实际B站入口缺失、原网页不能播放，并反馈黑白闪跳；此次未公开且暂停发布。真实站点/账号/可见流畅度未验证。独立原生WebKit测试12/12帧，隐藏集成测试仅3个呈现回调，不是帧率结论；不改CEF核心、不复制凭证，不代表HDR/DRM或全部网站兼容。上游安全修补缺口、非Developer ID及未公证仍存在。 |
+
+| 1.0 Personal Preview / 155 | 2027-01-01 | Signed private media/theme maintenance candidate / integrated fixture pass | 兼容播放入口改为地址栏下清晰文字按钮；严格公开视频URL规范化，仅由已验证主机和公开视频ID构建干净地址，保留有限合法p/t并剥离追踪及未知参数，41/41原生策略通过。实际合成tracking原页点击均只请求清理后的地址，H.264/AAC双轨可信手势真实播完。侧栏、背板固定白色，主CEF普通和私密网页原生浅色偏好，网站固有深色CSS保持；17/17合并实际fixture通过。正常私有DMG签名及完整性校验。〔E34〕 | 未安装/公开；真实B站及YouTube播放还待用户验收，单独WebKit窗口不继承登录状态、其系统配色不受主CEF改变；不宣称HDR/DRM或可见帧率已验收。网站自身选择深色仍保留；上游CEF安全修补缺口、非Developer ID、未公证仍存在。 |
 
 ## iOS：独立原型
 
