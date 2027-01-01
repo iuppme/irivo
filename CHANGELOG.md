@@ -106,7 +106,9 @@
 
 | 1.0 Personal Preview / 152 | 2027-01-01 | Signed public experimental pre-release / maintenance install verified | B151工作区保护累计回归、10页单次正常退出及重启、提示取消、主备恢复、显式空防复活；真实跨标签最大化/恢复/系统全屏；深浅网页自动侧栏、透明及无痕回退；声明图标同源限定参数PNG、恶意CRC和重定向拒绝；真实维护升级前8普通标签与升级后三次8/8分组顺序一致，其他根资料不变。〔E31〕 | Apple Development非Developer ID、未公证；上游CEF安全修补缺口及H.264/AAC/HEVC能力缺失，实际用户报告官网扩展安装失败或出现独立Chromium窗口，原因继续调查，崩溃重启1 favicon请求；实体滚轮及真实站点完整兼容未验收。公开资产已匿名读取并与本地SHA一致，非正式发行。 |
 
-| 1.0 Personal Preview / 153 | 2027-01-01 | Signed private candidate / registry feedback fixture verified | 真实Chromium扩展登记反馈：原生下载结束仅为待确认，匹配真实自制MV3登记ID才提示成功；缺失三次后未确认，取消不误报，整条原生工具栏保持隐藏。官网路由17/17，实际128KiB普通下载、明确链接导出、敏感链不持久化通过。正常私有DMG签名及12/12可执行文件校验。〔E32〕 | 未安装、未公开；真实官方商店未重新安装，原生安装通知仍可能打开独立Chromium窗口，任意扩展popup/side panel不支持。上游安全缺口、非Developer ID、未公证、实际媒体网站兼容仍未解除。 |
+| 1.0 Personal Preview / 153 | 2027-01-01 | Signed private candidate / registry feedback fixture verified | 真实Chromium扩展登记反馈：原生下载结束仅为待确认，匹配真实自制MV3登记ID才提示成功；缺失三次后未确认，取消不误报，整条原生工具栏保持隐藏。官网路由17/17，实际128KiB普通下载、明确链接导出、敏感链不持久化通过。追加真实DNR合成MV3拦截11/11，扩展自身角标7→2，单插件角标未能接入托盘。正常私有DMG签名及12/12可执行文件校验。〔E32〕 | 未安装、未公开；真实官方商店未重新安装，原生安装通知仍可能打开独立Chromium窗口，任意扩展popup/side panel不支持。上游安全缺口、非Developer ID、未公证、实际媒体网站兼容仍未解除。 |
+
+| 1.0 Personal Preview / 154 | 2027-01-01 | Signed private media compatibility candidate / integrated fixture pass | 独立系统WebKit兼容播放窗口，仅符合严格规则的普通B站/YouTube公开视频地址显示一次点击入口；25/25原生URL策略、真实CEF侧栏点击和独立WebKit MSE原创静音H.264/AAC分片10/10集成测试通过，可信播放手势、结束无错误、原CEF标签未变、合成Cookie双向隔离、关闭重开临时会话、无痕按钮隐藏。正常私有DMG签名、12/12可执行文件、CRC验核。〔E33〕 | 未实际安装或公开、实站账号/播放/可见流畅度未验证。独立原生WebKit测试12/12帧，隐藏集成测试仅3个呈现回调，不是帧率结论；不改CEF核心、不复制凭证，不代表HDR/DRM或全部网站兼容。上游安全修补缺口、非Developer ID及未公证仍存在。 |
 
 ## iOS：独立原型
 
