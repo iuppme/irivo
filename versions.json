@@ -789,6 +789,17 @@
       "limitations": "仅合成隔离网页及原创静音媒体；未验收真实网站登录、受保护流、DRM、HDR、真实购物站或实体滚轮；不等于所有网站兼容。手动引擎开关默认关闭。保留首次宿主、购物和清理夹具失败记录；高级清理按站 Chromium 仅准确主机 Cookie（不含域 Cookie），按站缓存/网站资料仅 WebKit，Chromium 内部历史不保证完整清除。数据清理实测是隔离记录/回调、未接触真实用户资料。未实际维护安装个人配置。上游CEF安全补丁缺口、非Developer ID、未公证仍适用；实验版不用于日常或敏感浏览。"
     },
     {
+      "platform": "macOS",
+      "version": "1.0 Personal Preview",
+      "build": 159,
+      "revision": "r2",
+      "date": "2027-01-02",
+      "status": "Signed B159 same-version public experimental revision / dual-engine scoped HTTP cache pass",
+      "changes": "B159同版本维护修订：高级菜单真实可信点击及原生确认接入 Chromium 精确 HTTP(S) origin HTTP 缓存清理。五来源15阶段真实集成：目标重新取资源、同主机不同端口及其他四来源均保持缓存，合成Cookie/localStorage保持；独立五来源24阶段验证、网页伪造及内置资源篡改负例通过。WebKit独立持久测试双来源6阶段，目标刷新、另一来源原缓存及Cookie/存储保持。12个Mach-O严格签名、DMG验证与只读挂载全文件SHA一致，官方CEF及五helper字节不变，未含用户资料。2027-01-02 08:28 在v1.0-b159追加公开r2资产，匿名核验大小、SHA和说明，原包保留。",
+      "evidence": "E39",
+      "limitations": "缓存清除不是Cookie或站点存储删除；Chromium按精确 scheme/host/port，不等同整个域名或所有子域；WebKit按网站资料记录。真实用户资料、账号及商品站未测试，未维护安装。上游CEF安全补丁缺口、非Developer ID、未公证仍适用；仅实验预览。"
+    },
+    {
       "platform": "iOS",
       "version": "0.1 prototype r1",
       "build": "未单独确认",
@@ -1071,12 +1082,12 @@
   ],
   "latest_windows_native_fixture": "W020",
   "latest_private_macos_candidate": 159,
-  "latest_private_macos_candidate_status": "B159 signed public experimental preview; isolated runtime fixture passed, personal maintenance install not verified",
+  "latest_private_macos_candidate_status": "B159-r2 signed public experimental revision, isolated dual-engine scoped HTTP cache pass; personal maintenance install not verified",
   "latest_windows_private_install": "W020",
   "latest_windows_candidate": "W020",
   "latest_macos_isolated_fixture": 159,
   "latest_public_macos_build": 159,
   "latest_media_research_build": 156,
   "latest_mac_maintenance_revision": "r2",
-  "latest_public_macos_revision": null
+  "latest_public_macos_revision": "r2"
 }
