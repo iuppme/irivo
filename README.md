@@ -1,5 +1,7 @@
 # irivo — version history
 
+[Technical showcase / 技术展示与预览状态](SHOWCASE.md)
+
 这是 **文档专用历史沿革档案**，用于保留浏览器从原型到本地个人预览的真实版本活动；不保存完整开发工程、安装包、签名证书、私钥、个人配置或浏览记录，也不代表开源或正式发布。
 
 - [CHANGELOG.md](CHANGELOG.md)：macOS 0.0.x、B100–B159、iOS 原型与 Windows 移植的逐版本记录。
